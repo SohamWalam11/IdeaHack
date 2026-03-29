@@ -1,0 +1,59 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Space+Grotesk:wght@400;500;700&display=swap");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ink: #081c24;
+  --sand: #f5f1e6;
+  --mint: #a4f3ca;
+  --signal: #f97316;
+  --sky: #8ec5ff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--sand);
+  font-family: "Space Grotesk", sans-serif;
+  background:
+    radial-gradient(circle at 8% 10%, rgba(164, 243, 202, 0.25), transparent 22%),
+    radial-gradient(circle at 88% 16%, rgba(142, 197, 255, 0.22), transparent 26%),
+    radial-gradient(circle at 50% 88%, rgba(249, 115, 22, 0.18), transparent 28%),
+    linear-gradient(160deg, #041017, #071923 50%, #0f2835);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.glass {
+  background: rgba(10, 25, 34, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(14px);
+}
+
+.pulse-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  background: var(--mint);
+  box-shadow: 0 0 0 rgba(164, 243, 202, 0.5);
+  animation: pulse-ring 1.8s infinite;
+}
+
+@keyframes pulse-ring {
+  0% {
+    box-shadow: 0 0 0 0 rgba(164, 243, 202, 0.5);
+  }
+  70% {
+    box-shadow: 0 0 0 14px rgba(164, 243, 202, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(164, 243, 202, 0);
+  }
+}
